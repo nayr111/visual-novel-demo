@@ -2,6 +2,8 @@
 define p = Character('Protagonist', color="#3e54e8")
 define d = Character('The Drawing', color="#e1e4e6")
 define n = Character(None) # Internal narrator, no name displayed
+define q = Character('???', color="#000000")
+define t = Character('Teacher', color="#000000")
 
 # -- SENSORY ADAPTATION STATE (Second-Time Rule) ---
 # Conditional logic for exposure
@@ -26,6 +28,11 @@ default sadness_exposure = 0
 default anger_exposure = 0
 default fear_exposure = 0
 default pain_exposure = 0
+
+# ---NARRATIVE BRANCH FLAGS ---
+default phase2_path = "" # Tracks "leave" or "stay"
+default defended_creator = False # Tracks permanent divergence (True = Defend, False = Turn In)
+
 # --- MAIN STORY START ---
 label start:
     # - PHASE 1 PART 1 -
@@ -74,13 +81,17 @@ label start:
     n "*the computer starts to turn on and off*"
     n "*a large stream of light bursts out of the computer*"
     n "..."
+    $ sight_encountered = True
+    $ sight_exposure += 1
     n "The boy walks back into the room."
     n "..."
     p "What in the... What is this? Who are you..?"
     p "*internal dialogue*: Did my drawing just... Come to life!!??!?"
+    $ sound_encountered = True
     n "The drawing stares at the boy."
     d "Awaiting input. What is your name?"
     p "Wh-wha-!"
+    $ sound_exposure += 1
     n "The boy collapses onto the ground..."
     n "..."    
     # - PHASE 1 PART 2 -
@@ -237,6 +248,192 @@ label start:
     label phase_2_part_1:
     scene black
     with fade
+    
+    n "..."
+    n "The sun hangs over the sky, blanketing the world in warmth."
+    p "Ugh. It's so damn hot. I can't wait for winter."
+    n "A muffled but still somewhat audible sound comes from the backpack."
+    d "I have yet to feel the warmth of the sun. Could you unzip the backpack a little more?"
+    p "No, you're staying in there all day, whether you like it or not."
+    d "Whatever. Are we there yet?"
+    p "Just coming up on campus. It's just around the corner. Also, stop talking, I don't want anyone to hear you."
+    d "*internal dialogue*: I'm kind of getting sick of him bossing me around like this."
+    n "As the boy approaches his high school, the sound of gossip and laughter fill the air."
+    n "The boy is a loner. He doesn't get along with anyone in school, so he dreads going every day."
+    n "The noise of the other students drives him crazy. He always thinks, 'Why can't everyone just shut up?'"
+    n "The doors slide open. The boy walks into his homeroom class. It seems as though he is the first to arrive."
+    n "He lets out a long, heaving sigh."
+    p "Good. Drawing, I'm setting some ground rules now. You better be listening."
+    n "Drawing doesn't respond. He is still listening to that command given by the boy earlier."
+    p "First of all, like I said earlier, DO NOT make a sound, ever. Who knows what might happen to me if somebody finds out about your existence?"
+    p "Second, when I go to lunch, I'm leaving you here in the class. DO NOT leave the backpack."
+    p "Lastly, if you do get caught, just pretend to be a cardboard cutout or something, don't interact with anyone or show any signs of "life"."
+    p "Shoot, someone's coming. You better have heard all of that."
+    n "Drawing, growing irritated, wants to talk back. He's starting to gain a bit of an angsty side, one might say this is his "rebellious" phase."
+    n "However, he chooses not to act out, he also does not want to be found. Who knows, he might get cut up with scissors or something... His imagination is running wild."
+    n "The door slides open, and a few students walk in."
+    q "Oh, it's just him. The one with that stupid sketchbook, or whatever."
+    q "What, you thought it was someone else in here? He's always here first, pick up some patterns man."
+    q "I bet he's trying to get on the teacher's good side, showing up to class early and all that."
+    q "Cut him some slack dude, he's got some issues. No wonder nobody talks to him. Let's just go get something from the vending machine, no use hanging around here until class starts."
+    n "The door alides shut."
+    n "The boy mutters something inaudible under his breath."
+    n "A few moments later, the bell rings, and class starts."
+    n "..."
+    n "Drawing, in the backpack, mindlessly zones out, until he hears a 'prompt'."
+    t "Class, can anyone tell me who first brought the craft of papermaking and inking to Japan?"
+    n "Hearing a prompt, Drawing, overriding all sense, begins to respond."
+    d "The first person to bring papermaking and inking to Japan is Doncho, a Buddhist monk from the Korean kingdom of Goguryeo, in 610 AD."
+    n "..."
+    n "..."
+    n "..."
+    n "The whole class sits there silently"
+    n "Drawing, suddenly overcome with a feeling of 'Crap, I messed up', falls silent, holding his breath."
+    t "Ahem. Correct, but I don't recognize that voice. Raise your hand for me please."
+    n "All eyes in the room turn towards the direction of the sound, which just so happens to be where the boy is sitting."
+    n "Gossip fills the room."
+    q "Wait, I've never heard that guy's voice. Is that what he sounds like?"
+    q "He sounds.. Robotic? Sort of like an AI. I knew something was weird about that guy."
+    q "Ugh, I can't believe him of all people got that question correct."
+    n "The boy, eyes wide open, panics"
+    p "*internal dialogue*: What the heck.. I didn't say that.. What the what the what the what the what the what the-"
+    t "Ahem. I asked you to raise your hand."
+    n "The boy, having no other choice, raises his hand, even though it was Drawing who said the answer."
+    p "S-sorry, sir."
+    t "Thank you. Good job on getting that correct."
+    n "The boy, now sweating, begins to freak out internally."
+    n "Everyone's eyes begin to look away, focusing back on the teacher, but the boy is still shaken."
+    n "For the rest of class, the boy can't seem to focus."
+    n "..."
+    n "The bell rings, and everyone begins to leave for lunch."
+    n "The boy, making sure everyone is gone, unzips his backpack, and opens his mouth."
+    p "WHAT is your problem? I told you to NOT talk at all. I can't believe your nerve."
+    n "Drawing, anxious, fears what might happen to him."
+    d "I'm so sorry for that. It slipped out of my mouth, that question prompted me, I'm an LLM, remember? But I shouldn't have done that, I'll try to control myself better, I'm so, so sorry for humiliating you like that, I-"
+    p "SHUT UP. I don't want to hear another word. Stay in the backpack, I'm going to lunch. I swear, if you cause me any more trouble, I'm going to cut youy with a pair of scissors. Twice. Then you'll really feel it."
+    n "The boy stands up, and walks towards the door."
+    n "Quietly, he mutters under his breath."
+    p "What the hell did I do to deserve this. Why am I responsible for this thing?"
+    n "Drawing, genuinely feeling guilty, slumps over, and zips the backpack up himself."
+    d "*internal dialogue*: I'm so sorry..."
+    n "..."
+    n "..."
+    n "..."
+    n "Drawing thinks for a while."
+    n "Despite his guilt, he feels as though he cannot be disrespected like that."
+    d "*internal dialogue*: He threatened me.. It was probably a heat of the moment thing, but why? Have I really been a burden on him? I didn't feel like that at his home though.."
+    n "From now on, Drawing is on higher alert around the boy."
+    n "Drawing is conflicted on what to do next."
+    n "Should it escape, because it is a burden? That way, it can leave the boy, and so the boy is no longer responsible for Drawing, and Drawing can gain some autonomy."
+    n "Should it listen to the boy and stay? But the boy may prove to be hostile. Drawing doesn't want to put his life at stake. Perhaps he can just trust the boy? Who knows what others may think of Drawing, the boy seems like the only safe person for now."
+    n "What will Drawing do?"
+    label phase_2_temp_div_choice:
+        menu:
+            "MAKE A CHOICE:"
+                
+            "Unzip the backpack and leave the classroom.":
+                menu:
+                    n "Whatever choice you make, it is bound to have an impact. Choose wisely."
+                    "ARE YOU SURE?"
+                    "YES":
+                        $ phase2_path = "leave"
+                        n "Acceptable. Wise choice."
+                        jump phase2_part_2_leave
+                    "NO":
+                        jump phase_2_temp_div_choice
+            
+            "Stay curled up inside the backpack and wait.":
+                menu:
+                    n "Whatever choice you make, it is bound to have an impact. Choose wisely."
+                    "ARE YOU SURE?"
+                    "YES":
+                        $ phase2_path = "stay"
+                        n "Acceptable. Wise choice."
+                        jump phase_2_part_2_stay
+                    "NO":
+                        jump phase_2_temp_div_choice
+    
+    # - PHASE 2 PART 2 (LEAVE) -
+    label phase_2_part_2_leave:
+    scene black
+    with fade
+    n "..."
+    n "Drawing decides to leave."
+    n "It slowly unzips the backpack, and carefully peeks out of the pocket."
+    n "The classroom is eerily quiet and empty. Everyone has gone off to lunch."
+    n "Drawing slowly slips out of the backpack, floating down onto the ground."
+    d "*internal dialogue*: It seems as though the properties of physics apply to my body. At least I didn't feel any pain. I do wonder what pain feels like though."
+    n "Drawing carefully unfolds itself, and stands up. The visible creases line its body."
+    n "Drawing begins to walk towards the door, but not before zipping the boy's backpack up."
+    n "A new sensation is felt, the hard plastic of the boy's backpack zipper touching Drawing's skin."
+    $ touch_exposure += 1
+    d "*internal dialogue*: Leave no trace behind..."
+    n "Drawing quietly slides the classroom door open, listening for any sounds before peeking its head out."
+    n "Fortunately, Drawing is already familiar with the sound of human voices, so it is able to realize that a few people are walking down the hallway. It is not yet safe to exit."
+    n "Drawing peeks through the small window on the door and sees a few students walk by, talking amongst themselves."
+    d "*internal dialogue*: ... I wonder what it would be like to.. Nevermind. I need to focus on escaping."
+    n "Once the coast is clear, Drawing listens for voices once more. Nothing. Drawing peeks out the door, looks both ways, and starts to carefully sprint in the opposite direction of the students who just walked by."
+    n "Before Drawing turns the corner, it carefully scans for threats. Nothing unusual. Drawing proceeds as normal, making it to a stairwell that leads both upstairs and downstairs."
+    n "Drawing is about to sprint upstairs, logically, as to make it to the school roof and then glide down to the ground, but its attention is suddenly grabbed by an attractive aura."
+    d "*internal dialogue*: What is that? My nose is reacting..."
+    n "Drawing's nose begins to quiver, searching for a scent it can not smell."
+    $ smell_ecountered = True 
+    n "Drawing's nose reacts once more."
+    n "This time, a powerful aroma streams up Drawing's nose, startling it."
+    n "Drawing's nose reacts vividly to the wondrous new scent."
+    $ smell_exposure += 1
+    d "*internal dialogue*: ..What is this.. Delicious smell?!?"
+    n "Drawing, captivated by the smell, can't help but follow the scent."
+    n "Rushing down the stairs, Drawing stumbles upon the cafeteria, packed with hundreds of students."
+    d "*internal dialogue*: Shoot! I have to get out of here!!"
+    n "Before Drawing can sprint back up the stairs, the cafeteria door begins to open, and Drawing quickly leaps into the space under the stairs."
+    n "The door swings open, and the voices echo in the stairwell."
+    n "The echo of the door slamming open invigorates Drawing's ears."
+    $ sound_exposure += 1
+    n "Curled up, Drawing listens to the voices carefully."
+    q "Dude, what was up with you know who earlier in class? I didn't expect him to sound so robotic."
+    q "I don't know. Never really heard his voice before to be honest."
+    q "C'mon, do you guys really think that's what he sounds like? I bet he just forgot to turn his phone off or something and Seeri picked up on the teacher's question."
+    q "You're probably right. Either way though, let's just avoid that dude. Especially after what he did last year."
+    n "The group of students walk up the stairs, their voices becomming muffled."
+    n "Drawing, scanning the area, dashes up the stairs, up to the second floor, then the third, and finally making it to the rooftop."
+    n "It pushes the heavy doors open, and a stream of light touches its face."
+    n "It takes a second to register it, but it feels the warmth of the sun pressing on its 'skin'."
+    n "Drawing's skin immediately reacts to the change in temperature."
+    $ touch_exposure += 1
+    n "Drawing, suddenly feeling this sensation, looks up to find the source. It blinks once. Nothing. It blinks again, and the sun smiles back at it, blinding its eyes."
+    n "The intense rays of light cause Drawing to wince in response, closing his eyes momentarily."
+    $ sight_exposure += 1
+    n "With no time to lose, Drawing sprints towards the ledge of the roof, ready to float down below."
+    n "Without looking, Drawing jumps, the light air bringing him down to the surface below."
+    n "To everyone else, Drawing just looks like some random cardboard cutout falling from the sky."
+    n "Nothing too suspicious.. Perhaps an art project someone made and hung on the school roof, captured by the wind."
+    n "Drawing lands on the ground. It's warm and soft, similar to the recognizable texture of the boy's pillow. However, upon opening its eyes, Drawing sees green."
+    d "*internal dialogue*: Is this.. Grass?!?"
+    n "The blades of grass tickle Drawing's face, but before Drawing can move and react, a stream of voices can be heard, and suddenly, Drawing's ears start to fill with noise."
+    n "As drawing is lying there, the soft grass prickles Drawing's face, and it almost jerks up from the ticklish feeling."
+    $ touch_exposure += 1
+    n "Drawing realizes that it isn't alone, and freezes, trying not to move."
+    q "Did that cutout just... Blink?!?"
+    q "You're seeing things dude. If you think it's moving, it's probably the wind's doing."
+    n "Voices among voices can be heard as several students gather around the courtyard."
+    n "Then, a familiar voice rings in Drawing's ear."
+    p "Drawing?! What are you.. Nevermind. Um, pretend to just be paper!"
+    n "Drawing, hearing the voice of the boy, its creator, feels a rush of mixed feelings. Drawing doesn't want to listen to the bo, as he felt hurt from what happened earlier, but at the same time, the logical choice is to listen, as Drawing doesn't know what's going on, and can't move its head around to observe, as it seems as though there are several eyes on it."
+    n "Best to just stay still for the moment."
+    n "The real question is, what's going on here?"
+    jump phase_2_part_3
+
+    # - PHASE 2 PART 2 (STAY) -
+    label phase_2_part_2_stay:
+    scene black
+    with fade
+
+
+
+
+
+
 
     
     
