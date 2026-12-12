@@ -428,6 +428,8 @@ label start:
     label phase_2_part_2_stay:
     scene black
     with fade
+    
+
 
 
 
