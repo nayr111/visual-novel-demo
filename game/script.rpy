@@ -4,6 +4,8 @@ define d = Character('The Drawing', color="#e1e4e6")
 define n = Character(None) # Internal narrator, no name displayed
 define q = Character('???', color="#000000")
 define t = Character('Teacher', color="#000000")
+define a = Character('School Admin', color="#000000")
+define h = Character('School Director', color ="#000000")
 
 # -- SENSORY ADAPTATION STATE (Second-Time Rule) ---
 # Conditional logic for exposure
@@ -428,7 +430,148 @@ label start:
     label phase_2_part_2_stay:
     scene black
     with fade
+    n "..."
+    n "Drawing decides to stay."
+    n "It's safer that way."
+    n "Even if the boy is a little suspicious right now, listening to him might prove valuable, especially because Creator has already provided a place for Drawing to stay, and earning his trust now would be easier than earning a stranger's trust."
+    n "Drawing sits in the backpack, curled up in a ball."
+    n "After about 20 minutes of waiting, the sound of a door swinging open startles Drawing, but it covers its mouth before it makes any noise."
+    $ sound_exposure += 1
+    n "Footsteps rush towards the backpack as Drawing, more fearful than ever, clutches its jaw even tighter, trying not to let out a single sound."
+    n "Suddenly, the backpack is zipped open, and a few folded up papers drop into the bag, falling on top of Drawing."
+    n "The backpack is zipped up again, and then picked up by somebody."
+    n "Drawing wants to confirm if it is the boy, but decides to not talk in case it isn't him."
+    n "Either way though, the boy could have at least said it was him, though perhaps he was in a hurry."
+    n "As the door opens and slams shut again, Drawing can hear that the person carrying the backpack away is running."
+    n "Suddenly, a strange aura starts to suffocate Drawing, as it flows around in the cramped backpack."
+    $ smell_encountered = True
+    n "The scent strikes up Drawing's nose, a strong, chemical smell."
+    d "*internal dialogue*: This is paint, isn't it? I'm starting to feel a bit lightheaded..."
+    $ smell_exposure += 1
+    n "Drawing is confused where the smell is coming from, but is too drowsy to think straight."
+    n "Drawing closes its eyes, as it drifts into the unconcious."
+    n "..."
+    n "..."
+    n "..."
+    n "Drawing awakens on a rough, patchy surface. As soon as it opens its eyes, it feels the warmth of the sun beaming on its 'skin', and the light piercing through its eyelids."
+    $ touch_exposure += 1
+    $ sight_exposure += 1
+    n "Moving involuntarily, Drawing turns over on the ground, avoiding the harsh rays of the sun."
+    n "A feeling similar to the boy's pillow caresses Drawing's hand."
+    d "*internal dialogue*: Is this.. Grass..?"
+    $ touch_exposure += 1
+    d "*internal dialogue*: Where am I..."
+    n "Suddenly, voices can be heard, and Drawing realizes it's not alone."
+    q "I can't believe you're stealing art again! Be original for once. Last time it was portraits, now you have paintings and a paper cutout? This time I'm going to have to seriously contact administrators. I gave you a chance already, and you do it again..."
+    n "The unfamiliar voice echoes throughout the courtyard, where many people have gathered."
+    n "Then, a hand grabs Drawing by the waist, but is quickly intercepted by another hand, as Drawing is pulled towards a familiar voice."
+    $ touch_exposure += 1
+    p "Wait! I actually made this one! Take the rest, I don't care, but you won't take this one from me!"
+    n "Drawing continues closing its eyes, confused but remains still."
+    n "Stealing? Paintings? Another chance?"
+    n "The real question is, what's going on here?"
+    jump phase_2_part_3
+
+    # - PHASE 2 PART 3 -
+    label phase_2_part_3:
+    scene black
+    with fade
+    n "..."
+    n "The air is still. A deathly silence hangs in the air."
+    n "Drawing, still laying on the ground, tilts its head towards the sound of the loud noise echoing across the courtyard."
+    q "Explain yourself! You can't keep getting away with this. I warned you once, and you have the audacity to do it again. I get that you're struggling, but that's no excuse for you to steal from others."
+    n "Drawing glances over at the boy, who is on the ground, kneeling before a tall man, who Drawing assumes as an administrator, who is standing menacingly above him."
+    n "The boy, trembling, manages a few words between his shaky breath."
+    p "I-I'm sorry! I really mean it this time! Please, please don't punish me, I won't do it again, I swear- I swear on my tuition to this school, just please, anything but expulsion, I can't afford to go to any other school!"
+    n "For a moment, the administrators stern gaze relaxes."
+    n "He says nothing, just standing there, looking down at the boy kneeling towards him as if he were a commoner bowing before a king."
+    n "Then, the admin sighs, letting out a long, tired breath."
+    a "Sit up. The proper punishment will be decided by the director. Whether that's suspension or expulsion, it doesn't matter. I get where you're coming from but stealing is never ok, and it is prohibited here. Of all places, stealing from an art school is like stealing fire from the gods. You're going to have a talk with the director, but first, you're going to return all of these artworks to their rightful owners, and apologize. For real this time, I know you just slipped them back into their canvases and desks last time."
+    n "The admin continues to stare at the boy, seemingly expecting him to stand up now, with a look on his face that paints 'What are you waiting for?'"
+    n "The boy, with a defeated, gaunt look on his face, slowly stands up, and starts to pick up the sprawled drawings on the ground, putting them into stacks on the grass, before picking up his backpack, ready to head back into the school to return the art properly."
+    p "Drawing.. Come. Help me out, will you?"
+    n "Drawing, surprised by his comment, hesitates."
+    n "It hesitates because it's wary of trusting the boy, especially after what happened earlier, but not just that. There's a larger problem at hand."
+    n "A few confused heads turn to look at the boy, then at Drawing."
+    n "Voices erupt from the crowd, murmurs filling the space."
+    q "Did he just.. Talk to that paper cutout?"
+    q "Are you really surprised? He's probably crazy in the head."
+    q "What the hell..."
+    q "Guys, it's not like that thing is actually a living thing.."
+    n "Drawing, despite deciding to reluctantly help the boy, stays still on the ground. It doesn't want to expose itself or put the boy at risk. Who knows how people might react if they realized there's a concious piece of paper out there?"
+    p "Come on, I don't even care if people know you exist. Let's just.. Go."
+    n "Drawing, making a decision, begins to get up."
+    n "Until,"
+    q "Stop right there. The decision has been made; you're getting expelled."
+    n "The whole courtyard goes silent, and the previous commotion dies down within a second."
+    n "Drawing glances at the boy, frozen in place. He slowly turns around, with a dreadful look on his pale face."
+    p "Wait, wait, I thought we talked this through, I thought I was getting a second chance, what the hell is this about?!"
+    n "Facing the boy, with arms crossed, a tired looking lady stares him right in the face."
+    n "Drawing, confused, glances at the lady, then back at the boy, and back to the lady again."
+    h "I'm the director of this school, and today, you're officially expelled. There's nothing else to it. You know what you did wrong, and this is your punishment. Stealing once gets you a strict warning. Stealing twice calls for immediate action. The guidelines and code of conduct of this school state that stealing and plagiarism is a high class offense. Not only did you steal once, you stole twice, and ironically, you said the same apology last time, only to do it once more. We can't trust you. Pack your stuff and leave campus; do not come back. Leave the artwork there, I'll take care of that. I'll be contacting your parents later."
+    n "The boy, taken aback, immediately shouts to defend himself."
+    p "How was I supposed to know that was a high class offense? Who even reads the guidelines?! I can't afford any other school, you're just gonna leave me hanging like this? And, you know, giving me another chance then switching it up is absolutely outrageous. You know what.. I... I don't even care about this school anyway! Damn you all! I'm glad I don't have to ever come back to this school ever again!"
+    n "The boy begins to storm off, his face scrunching up as his eyes begin to water."
+    n "Drawing can tell he didn't mean those words. For what empathy he has learned, the boy DOES want to be here. He wants to stay, and he wants to create. However, it doesn't seem like that will be happening anytime soon."
+    h "Keep up that disrespect and no school will take you in. And I wasn't the one who gave you a second chance, that admin did, and he has no authority to do so. You were never guaranteed a second chance anyways. Have a good life."
+    n "Drawing, trying its hardest not to move or react, suddenly feels as though it HAS to do something now. A gut feeling maybe? If it didn't act now, it would regret it later."
+    n "But, what exactly is it supposed to do? The expulsion has already happened. The boy's footsteps are getting quieter. The director is beginning to turn around and walk away. Her voice ringing through the air as she demands all students return to class."
+    n "The only thing Drawing can think of is to get up and expose itself to the world. There isn't much else it can do."
+    n "With a new found resolve, Drawing decides to take it into its own hands. The hands that are beginning to fill with color, the ones that are beginning to feel for the first time."
+    n "There's no going back now."
+    n "Drawing stands up, and opens its mouth."
+    d "We're not done yet!"
+    n "Suddenly, everyone turns around, and their eyes fixate on Drawing."
+    n "Some eyes go wide, some people scream."
+    n "A rush of feelings drown out all of the noise, Drawing now given the spotlight."
+    n "Drawing doesn't know what to say. Drawing all of this attention, for what reason?"
+    n "It doesn't even know whether it will defend the boy, or leave him to deal with the consequences."
+    n "There isn't a definitive choice, because both are logical and valid to Drawing."
+    n "The scale weighs two choices. Defend the boy, accepting that humans are fundamentally flawed, but deserve the chance to change, for good this time, staying with the boy to help him grow as a person, or let the boy bear the consequences of his actions, deservingly so, cutting ties with him and prioritizing justice."
+    n "Both choices are bound to have a major impact on both the boy and Drawing. There is no right or wrong answer."
+    n "Shall he be punished for stealing fire, because stealing is a crime, or shall he be pardoned for gifting fire to humanity, because gifting is charity?"
+    n "Leaving will ultimately allow Drawing to gain self autonomy, and staying will ultimately allow Drawing to gain a grasp into the human soul."
+    n "Choose wisely."
+    n "The world is your oyster."
+    label phase_3_perm_div_choice:
+        menu:
+            "WHAT WILL DRAWING DO?:"
+                
+            "Defend the boy":
+                menu:
+                    n "Whatever choice you make, it WILL have an impact. Choose wisely."
+                    "ARE YOU SURE?"
+                    "YES":
+                        $ defended_creator = True
+                        n "Wise choice. May your wisdom blossom the years that follow. The destiny of the flame carried by the champion has been set in stone."
+                        jump phase_3_path_a_start
+                    "NO":
+                        jump phase_3_perm_div_choice
+            
+            "Turn him in":
+                menu:
+                    n "Whatever choice you make, it WILL have an impact. Choose wisely."
+                    "ARE YOU SURE?"
+                    "YES":
+                        $ defended_creator = False
+                        n "Wise choice. May your wisdom blossom the years that follow. The destiny of the flame carried by the champion has been set in stone."
+                        jump phase_3_part_b_start
+                    "NO":
+                        jump phase_3_perm_div_choice
     
+    # - PHASE 3 PATH A -
+    label phase_3_path_a_start:
+    scene black
+    with fade                   
+
+
+
+    # - PHASE 3 PATH B -
+    label phase_3_path_b_start:
+    scene black
+    with fade      
+
+
 
 
 
