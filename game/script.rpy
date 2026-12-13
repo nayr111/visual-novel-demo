@@ -484,7 +484,7 @@ label start:
     n "The boy, trembling, manages a few words between his shaky breath."
     p "I-I'm sorry! I really mean it this time! Please, please don't punish me, I won't do it again, I swear- I swear on my tuition to this school, just please, anything but expulsion, I can't afford to go to any other school!"
     p "Look, it may seem like I'm stealing for malicious purposes, but I have a family to feed, my family doesn't make enough income to support ourselves, and I can't hold a stable job, I need the money I make from stealing these artworks!"
-    p "I know it's not ok, but I'm really at a crossroads here..."
+    p "I know it's not ok, but I'm really at a crossroads here... Please.. allow me to make up for my wrongdoings, I'll work hard to find a proper job, and I won't resort to theft!"
     n "For a moment, the administrators stern gaze relaxes."
     n "He says nothing, just standing there, looking down at the boy kneeling towards him as if he were a commoner bowing before a king."
     n "Then, the admin sighs, letting out a long, tired breath."
