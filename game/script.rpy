@@ -483,6 +483,8 @@ label start:
     n "Drawing glances over at the boy, who is on the ground, kneeling before a tall man, who Drawing assumes as an administrator, who is standing menacingly above him."
     n "The boy, trembling, manages a few words between his shaky breath."
     p "I-I'm sorry! I really mean it this time! Please, please don't punish me, I won't do it again, I swear- I swear on my tuition to this school, just please, anything but expulsion, I can't afford to go to any other school!"
+    p "Look, it may seem like I'm stealing for malicious purposes, but I have a family to feed, my family doesn't make enough income to support ourselves, and I can't hold a stable job, I need the money I make from stealing these artworks!"
+    p "I know it's not ok, but I'm really at a crossroads here..."
     n "For a moment, the administrators stern gaze relaxes."
     n "He says nothing, just standing there, looking down at the boy kneeling towards him as if he were a commoner bowing before a king."
     n "Then, the admin sighs, letting out a long, tired breath."
