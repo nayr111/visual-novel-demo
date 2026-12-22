@@ -1,0 +1,8 @@
+planning for the visual novel project.
+as of 12/22/26:
+-finished rough draft of the entire script.
+-tomorrow: finalize the script.
+-soon: revise the main gameplay gimmick: points go towards an interactive minigame where the player colors in drawing after every part. 
+
+later:
+-initiate phase 2 and focus on game design
