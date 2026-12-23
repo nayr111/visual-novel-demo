@@ -52,8 +52,8 @@ label start:
     label name_choice:
         n "What will you name this masterpiece?"
         $ player_name = renpy.input("INSERT NAME HERE", length=20).strip()
-            if player_name == "":
-                $ player_name = "Drawing"
+        if player_name == "":
+            $ player_name = "Drawing"
         menu:
             "[player_name]. Are you sure?"
             "Yes":
