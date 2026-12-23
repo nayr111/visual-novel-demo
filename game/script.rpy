@@ -185,14 +185,14 @@ label start:
     n "It can feel its hand physically touch the object, but it lifts its hand away out of surprise."
     d "*internal dialogue*: I didn't feel anything, but I felt something."
     n "It doesn't feel anything."
-    $ touch_encountered = True
+    $ touch_encountered = True # add brief sparkles
     # second time (and beyond): cognitive adaptation (+1 exposure point)
     n "The Drawing touches the pillow again, this time, trying to feel an actual sensation."
     n "What he got in return was a fuzzy feeling on his palm, warm and textured."
     n "The softness of the pillow entrances the Drawing."
-    d "*internal dialogue*: I recognize this texture now. It compresses under pressure."
+    dt "I recognize this texture now. It compresses under pressure."
     n "The sensation locks into place. A faint spark of color settles into his fingertips." # sparkle sound effects, signifying +1 points!
-    $ touch_exposure += 1
+    $ touch_exposure += 1 # add large sparkles
     n "The Drawing, amazed, zones out and holds onto the pillow tightly."
     n "The door creaks open, and the boy pauses at the door."
     p "Uhh.. What.. are you doing?"
@@ -217,12 +217,12 @@ label start:
     n "Reluctantly, The boy grabs the Drawing by the torso, and begins to fold. Strangely, the Drawing feels somewhat warm, despite not even having any internal organs or blood flowing through his 'body'."
     if not pain_encountered:
         # - first time: sensory shock only (does NOT add a point)
-        $ pain_encountered = True
+        $ pain_encountered = True # add paper crease sound effect
         n "A sharp compression overcomes the Drawing, but no pain is felt. Yet." 
     else:
         # - second time (and beyond): sensory adaptation -
         $ pain_exposure += 1
-        d "*internal dialogue*: Pressure along the seam again. My form yields to the crease."
+        dt "Pressure along the seam again. My form yields to the crease."
         n "The pain has been processed. A sense of peace overcomes the Drawing." # sparkle sound effects, signifying +1 points!
 
     n "With that, the Drawing was folded in two, then into four. The boy stuffed him in his bag, and zipped it up slightly but left a small opening for air."
