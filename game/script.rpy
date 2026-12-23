@@ -354,34 +354,34 @@ label start:
     n "It slowly unzips the backpack, and carefully peeks out of the pocket."
     n "The classroom is eerily quiet and empty. Everyone has gone off to lunch."
     n "Drawing slowly slips out of the backpack, floating down onto the ground."
-    d "*internal dialogue*: It seems as though the properties of physics apply to my body. At least I didn't feel any pain. I do wonder what pain feels like though."
+    dt "It seems as though the properties of physics apply to my body. At least I didn't feel any pain. I do wonder what pain feels like though."
     n "Drawing carefully unfolds itself, and stands up. The visible creases line its body."
     n "Drawing begins to walk towards the door, but not before zipping the boy's backpack up."
     n "A new sensation is felt, the hard plastic of the boy's backpack zipper touching Drawing's skin."
-    $ touch_exposure += 1
-    d "*internal dialogue*: Leave no trace behind..."
+    $ touch_exposure += 1 # add large sparkles
+    dt "Leave no trace behind..."
     n "Drawing quietly slides the classroom door open, listening for any sounds before peeking its head out."
     n "Fortunately, Drawing is already familiar with the sound of human voices, so it is able to realize that a few people are walking down the hallway. It is not yet safe to exit."
     n "Drawing peeks through the small window on the door and sees a few students walk by, talking amongst themselves."
-    d "*internal dialogue*: ... I wonder what it would be like to.. Nevermind. I need to focus on escaping."
+    dt "... I wonder what it would be like to.. Nevermind. I need to focus on escaping."
     n "Once the coast is clear, Drawing listens for voices once more. Nothing. Drawing peeks out the door, looks both ways, and starts to carefully sprint in the opposite direction of the students who just walked by."
     n "Before Drawing turns the corner, it carefully scans for threats. Nothing unusual. Drawing proceeds as normal, making it to a stairwell that leads both upstairs and downstairs."
     n "Drawing is about to sprint upstairs, logically, as to make it to the school roof and then glide down to the ground, but its attention is suddenly grabbed by an attractive aura."
-    d "*internal dialogue*: What is that? My nose is reacting..."
+    dt "What is that? My nose is reacting..."
     n "Drawing's nose begins to quiver, searching for a scent it can not smell."
-    $ smell_ecountered = True 
+    $ smell_ecountered = True # add small sparkles
     n "Drawing's nose reacts once more."
     n "This time, a powerful aroma streams up Drawing's nose, startling it."
     n "Drawing's nose reacts vividly to the wondrous new scent."
-    $ smell_exposure += 1
-    d "*internal dialogue*: ..What is this.. Delicious smell?!?"
+    $ smell_exposure += 1 # add large sparkles
+    dt "..What is this.. Delicious smell?!?"
     n "Drawing, captivated by the smell, can't help but follow the scent."
     n "Rushing down the stairs, Drawing stumbles upon the cafeteria, packed with hundreds of students."
-    d "*internal dialogue*: Shoot! I have to get out of here!!"
+    dt "Shoot! I have to get out of here!!"
     n "Before Drawing can sprint back up the stairs, the cafeteria door begins to open, and Drawing quickly leaps into the space under the stairs."
     n "The door swings open, and the voices echo in the stairwell."
     n "The echo of the door slamming open invigorates Drawing's ears."
-    $ sound_exposure += 1
+    $ sound_exposure += 1 # add large sparkles
     n "Curled up, Drawing listens to the voices carefully."
     q "Dude, what was up with you know who earlier in class? I didn't expect him to sound so robotic."
     q "I don't know. Never really heard his voice before to be honest."
@@ -392,26 +392,27 @@ label start:
     n "It pushes the heavy doors open, and a stream of light touches its face."
     n "It takes a second to register it, but it feels the warmth of the sun pressing on its 'skin'."
     n "Drawing's skin immediately reacts to the change in temperature."
-    $ touch_exposure += 1
+    $ touch_exposure += 1 # add large sparkles
     n "Drawing, suddenly feeling this sensation, looks up to find the source. It blinks once. Nothing. It blinks again, and the sun smiles back at it, blinding its eyes."
-    n "The intense rays of light cause Drawing to wince in response, closing his eyes momentarily."
-    $ sight_exposure += 1
-    n "With no time to lose, Drawing sprints towards the ledge of the roof, ready to float down below."
-    n "Without looking, Drawing jumps, the light air bringing him down to the surface below."
+    n "The intense rays of light cause Drawing to wince in response, closing its eyes momentarily."
+    $ sight_exposure += 1 # add large sparkles
+    n "With no time to lose, Drawing sprints towards the ledge of the roof, ready to float down below." # jump + air sound effect
+    n "Without looking, Drawing jumps, the light air bringing him down to the surface below." # wind sound effect
     n "To everyone else, Drawing just looks like some random cardboard cutout falling from the sky."
     n "Nothing too suspicious.. Perhaps an art project someone made and hung on the school roof, captured by the wind."
-    n "Drawing lands on the ground. It's warm and soft, similar to the recognizable texture of the boy's pillow. However, upon opening its eyes, Drawing sees green."
-    d "*internal dialogue*: Is this.. Grass?!?"
+    n "Drawing lands on the ground. It's warm and soft, similar to the recognizable texture of the boy's pillow. However, upon opening its eyes, Drawing sees green." # soft grass sound effect
+    dt "Is this.. Grass?!?"
     n "The blades of grass tickle Drawing's face, but before Drawing can move and react, a stream of voices can be heard, and suddenly, Drawing's ears start to fill with noise."
     n "As drawing is lying there, the soft grass prickles Drawing's face, and it almost jerks up from the ticklish feeling."
-    $ touch_exposure += 1
+    $ touch_exposure += 1 # add large sparkles
     n "Drawing realizes that it isn't alone, and freezes, trying not to move."
     q "Did that cutout just... Blink?!?"
     q "You're seeing things dude. If you think it's moving, it's probably the wind's doing."
     n "Voices among voices can be heard as several students gather around the courtyard."
     n "Then, a familiar voice rings in Drawing's ear."
     p "Drawing?! What are you.. Nevermind. Um, pretend to just be paper!"
-    n "Drawing, hearing the voice of the boy, its creator, feels a rush of mixed feelings. Drawing doesn't want to listen to the bo, as he felt hurt from what happened earlier, but at the same time, the logical choice is to listen, as Drawing doesn't know what's going on, and can't move its head around to observe, as it seems as though there are several eyes on it."
+    n "Drawing, hearing the voice of the boy, its creator, feels a rush of mixed feelings."
+    d "Drawing doesn't want to listen to the boy, as he felt hurt from what happened earlier, but at the same time, the logical choice is to listen, as Drawing doesn't know what's going on, and can't move its head around to observe, as it seems as though there are several eyes on it."
     n "Best to just stay still for the moment."
     n "The real question is, what's going on here?"
     jump phase_2_part_3
