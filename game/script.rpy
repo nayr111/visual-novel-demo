@@ -427,7 +427,7 @@ label start:
     n "Even if the boy is a little suspicious right now, listening to him might prove valuable, especially because Creator has already provided a place for Drawing to stay, and earning his trust now would be easier than earning a stranger's trust."
     n "Drawing sits in the backpack, curled up in a ball."
     n "After about 20 minutes of waiting, the sound of a door swinging open startles Drawing, but it covers its mouth before it makes any noise."
-    $ sound_exposure += 1
+    $ sound_exposure += 1 # add large sparkles
     n "Footsteps rush towards the backpack as Drawing, more fearful than ever, clutches its jaw even tighter, trying not to let out a single sound."
     n "Suddenly, the backpack is zipped open, and a few folded up papers drop into the bag, falling on top of Drawing."
     n "The backpack is zipped up again, and then picked up by somebody."
@@ -435,28 +435,28 @@ label start:
     n "Either way though, the boy could have at least said it was him, though perhaps he was in a hurry."
     n "As the door opens and slams shut again, Drawing can hear that the person carrying the backpack away is running."
     n "Suddenly, a strange aura starts to suffocate Drawing, as it flows around in the cramped backpack."
-    $ smell_encountered = True
+    $ smell_encountered = True # add small sparkles
     n "The scent strikes up Drawing's nose, a strong, chemical smell."
-    d "*internal dialogue*: This is paint, isn't it? I'm starting to feel a bit lightheaded..."
-    $ smell_exposure += 1
+    dt "This is paint, isn't it? I'm starting to feel a bit lightheaded..."
+    $ smell_exposure += 1 # add large sparkles
     n "Drawing is confused where the smell is coming from, but is too drowsy to think straight."
     n "Drawing closes its eyes, as it drifts into the unconcious."
     n "..."
     n "..."
     n "..."
     n "Drawing awakens on a rough, patchy surface. As soon as it opens its eyes, it feels the warmth of the sun beaming on its 'skin', and the light piercing through its eyelids."
-    $ touch_exposure += 1
-    $ sight_exposure += 1
+    $ touch_exposure += 1 # add large sparkles
+    $ sight_exposure += 1 # add large sparkles
     n "Moving involuntarily, Drawing turns over on the ground, avoiding the harsh rays of the sun."
     n "A feeling similar to the boy's pillow caresses Drawing's hand."
-    d "*internal dialogue*: Is this.. Grass..?"
-    $ touch_exposure += 1
-    d "*internal dialogue*: Where am I..."
+    dt "Is this.. Grass..?"
+    $ touch_exposure += 1 # add large sparkles
+    dt "Where am I..."
     n "Suddenly, voices can be heard, and Drawing realizes it's not alone."
     q "I can't believe you're stealing art again! Be original for once. Last time it was portraits, now you have paintings and a paper cutout? This time I'm going to have to seriously contact administrators. I gave you a chance already, and you do it again..."
     n "The unfamiliar voice echoes throughout the courtyard, where many people have gathered."
     n "Then, a hand grabs Drawing by the waist, but is quickly intercepted by another hand, as Drawing is pulled towards a familiar voice."
-    $ touch_exposure += 1
+    $ touch_exposure += 1 # add large sparkles
     p "Wait! I actually made this one! Take the rest, I don't care, but you won't take this one from me!"
     n "Drawing continues closing its eyes, confused but remains still."
     n "Stealing? Paintings? Another chance?"
