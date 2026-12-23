@@ -56,7 +56,7 @@ label start:
             "[player_name]. Are you sure?"
             "Yes":
                 pass
-            "No":
+            "No, let's try again":
                 jump name_choice
     n "The boy starts to draw..."
     n "..."
@@ -66,10 +66,10 @@ label start:
     n "The boy exits the room."
     n "A few moments pass by..."
     n "The rain pours harder.. then.."
-    n "!BOOM!"
-    n "*lights flicker*"
-    n "*the computer starts to turn on and off*"
-    n "*a large stream of light bursts out of the computer*"
+    n "!BOOM!" # add thunder and boom sound here, shaking room
+    n "The lights start to flicker..." # add lights flickering
+    n "The computer starts to turn on and off..." # add computer screen flickering
+    n "Then, a large stream of light bursts out of the computer." # add light escapes from the computer
     n "..."
     $ sight_encountered = True
     $ sight_exposure += 1
