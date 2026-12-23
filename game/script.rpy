@@ -183,7 +183,7 @@ label start:
     n "It's hand extends outwards, making contact with the soft surface of the pillow."
     # first time: raw sensory input (does NOT add a point)
     n "It can feel its hand physically touch the object, but it lifts its hand away out of surprise."
-    d "*internal dialogue*: I didn't feel anything, but I felt something."
+    dt "I didn't feel anything, but I felt something."
     n "It doesn't feel anything."
     $ touch_encountered = True # add brief sparkles
     # second time (and beyond): cognitive adaptation (+1 exposure point)
