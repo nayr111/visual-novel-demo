@@ -34,6 +34,7 @@ default pain_exposure = 0
 # ---NARRATIVE BRANCH FLAGS ---
 default phase2_path = "" # Tracks "leave" or "stay"
 default defended_creator = False # Tracks permanent divergence (True = Defend, False = Turn In)
+default player_name = "Drawing"
 
 # --- MAIN STORY START ---
 label start:
@@ -45,31 +46,18 @@ label start:
     n "A boy walks into his room, and boots up his computer."
     n "He turns on a digital art program, and starts to draw."
     n "He decides to draw a monochrome character, perhaps for his visual novel project?"
-    # - CHOICE 1: LOOK -
-    n "CHOOSE YOUR LOOK:"
-    menu:
-        "FUNNY":
-            pass
-        "COOL":
-            pass
-        "NEUTRAL":
-            pass
-    # - CHOICE 2: PERSONALITY -
-    n "CHOOSE YOUR PERSONALITY:"
-    menu:
-        "TALKGPT":
-            pass
-        "LIBRA":
-            pass
-        "MONET":
-            pass
-    # - CHOICE 3: CONFIRMATION -
-    n "ARE YOU SURE?"
-    menu:
-        "YES":
-            pass
-        "NO":
-            pass
+    # - PLAYER NAME -
+    label name_choice:
+        n "What will you name this masterpiece?"
+        $ player_name = renpy.input("INSERT NAME HERE", length=20).strip()
+            if player_name == "":
+                $ player_name = "Drawing"
+        menu:
+            "[player_name]. Are you sure?"
+            "Yes":
+                pass
+            "No":
+                jump name_choice
     n "The boy starts to draw..."
     n "..."
     n "..."
