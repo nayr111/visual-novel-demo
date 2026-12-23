@@ -259,9 +259,9 @@ label start:
     n "Drawing doesn't respond. He is still listening to that command given by the boy earlier."
     p "First of all, like I said earlier, DO NOT make a sound, ever. Who knows what might happen to me if somebody finds out about your existence?"
     p "Second, when I go to lunch, I'm leaving you here in the class. DO NOT leave the backpack."
-    p "Lastly, if you do get caught, just pretend to be a cardboard cutout or something, don't interact with anyone or show any signs of "life"."
+    p "Lastly, if you do get caught, just pretend to be a cardboard cutout or something, don't interact with anyone or show any signs of 'life'."
     p "Shoot, someone's coming. You better have heard all of that."
-    n "Drawing, growing irritated, wants to talk back. He's starting to gain a bit of an angsty side, one might say this is his "rebellious" phase."
+    n "Drawing, growing irritated, wants to talk back. He's starting to gain a bit of an angsty side, one might say this is his 'rebellious' phase."
     n "However, he chooses not to act out, he also does not want to be found. Who knows, he might get cut up with scissors or something... His imagination is running wild."
     n "The door slides open, and a few students walk in."
     q "Oh, it's just him. The one with that stupid sketchbook, or whatever."
@@ -326,7 +326,7 @@ label start:
             "Unzip the backpack and leave the classroom.":
                 menu:
                     n "Whatever choice you make, it is bound to have an impact. Choose wisely."
-                    "ARE YOU SURE?"
+                    n "ARE YOU SURE?"
                     "YES":
                         $ phase2_path = "leave"
                         n "Acceptable. Wise choice."
@@ -337,7 +337,7 @@ label start:
             "Stay curled up inside the backpack and wait.":
                 menu:
                     n "Whatever choice you make, it is bound to have an impact. Choose wisely."
-                    "ARE YOU SURE?"
+                    n "ARE YOU SURE?"
                     "YES":
                         $ phase2_path = "stay"
                         n "Acceptable. Wise choice."
@@ -532,7 +532,7 @@ label start:
             "Defend the boy":
                 menu:
                     n "Whatever choice you make, it WILL have an impact. Choose wisely."
-                    "ARE YOU SURE?"
+                    n "ARE YOU SURE?"
                     "YES":
                         $ defended_creator = True
                         n "Wise choice. May your wisdom blossom the years that follow. The destiny of the flame carried by the champion has been set in stone."
@@ -543,7 +543,7 @@ label start:
             "Turn him in":
                 menu:
                     n "Whatever choice you make, it WILL have an impact. Choose wisely."
-                    "ARE YOU SURE?"
+                    n "ARE YOU SURE?"
                     "YES":
                         $ defended_creator = False
                         n "Wise choice. May your wisdom blossom the years that follow. The destiny of the flame carried by the champion has been set in stone."
