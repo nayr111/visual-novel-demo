@@ -324,8 +324,8 @@ label start:
             "MAKE A CHOICE:"
                 
             "Unzip the backpack and leave the classroom.":
+                n "Whatever choice you make, it is bound to have an impact. Choose wisely."
                 menu:
-                    n "Whatever choice you make, it is bound to have an impact. Choose wisely."
                     n "ARE YOU SURE?"
                     "YES":
                         $ phase2_path = "leave"
@@ -335,8 +335,8 @@ label start:
                         jump phase_2_temp_div_choice
             
             "Stay curled up inside the backpack and wait.":
+                n "Whatever choice you make, it is bound to have an impact. Choose wisely."
                 menu:
-                    n "Whatever choice you make, it is bound to have an impact. Choose wisely."
                     n "ARE YOU SURE?"
                     "YES":
                         $ phase2_path = "stay"
@@ -530,8 +530,8 @@ label start:
             "WHAT WILL DRAWING DO?:"
                 
             "Defend the boy":
+                n "Whatever choice you make, it WILL have an impact. Choose wisely."
                 menu:
-                    n "Whatever choice you make, it WILL have an impact. Choose wisely."
                     n "ARE YOU SURE?"
                     "YES":
                         $ defended_creator = True
@@ -541,8 +541,8 @@ label start:
                         jump phase_3_perm_div_choice
             
             "Turn him in":
+                n "Whatever choice you make, it WILL have an impact. Choose wisely."
                 menu:
-                    n "Whatever choice you make, it WILL have an impact. Choose wisely."
                     n "ARE YOU SURE?"
                     "YES":
                         $ defended_creator = False
