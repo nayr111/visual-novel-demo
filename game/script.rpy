@@ -1,6 +1,8 @@
 ﻿# --- CHARACTER DEFINITIONS ---
 define p = Character('Protagonist', color="#3e54e8")
+define pt = Character('Protagonist', color="#3e54e8", what_italic=True)
 define d = Character('The Drawing', color="#e1e4e6")
+define dt = Character('The Drawing', color="#e1e4e6", what_italic=True)
 define n = Character(None) # Internal narrator, no name displayed
 define q = Character('???', color="#000000")
 define t = Character('Teacher', color="#000000")
@@ -62,7 +64,7 @@ label start:
     n "..."
     n "..."
     n "..."
-    p "*yawn* I'm going to go get a glass of water.."
+    p "I'm going to go get a glass of water.." # add yawn sound effect
     n "The boy exits the room."
     n "A few moments pass by..."
     n "The rain pours harder.. then.."
@@ -76,7 +78,7 @@ label start:
     n "The boy walks back into the room."
     n "..."
     p "What in the... What is this? Who are you..?"
-    p "*internal dialogue*: Did my drawing just... Come to life!!??!?"
+    pt "Did my drawing just... Come to life!!??!?"
     $ sound_encountered = True
     n "The drawing stares at the boy."
     d "Awaiting input. What is your name?"
@@ -94,7 +96,7 @@ label start:
     n "He slowly blinks his eyes, rubbing them lightly."
     p "*internal dialogue*: Was that a dream just now..?"
     n "Suddenly, a suffocating sensation overcomes the boy."
-    p "hrgugh!??!?!? *loudly chokes and coughs*"
+    p "hrgugh!??!?!?" # add coughing and choking sound effects
     p "*internal dialogue*: WHAT THE HELL IS GOING ON?!?!?"
     n "A monotone voice can be heard, extremely close to the boy's ears."
     d "What do I do, human?"
