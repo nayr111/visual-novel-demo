@@ -5,6 +5,7 @@ define d = Character('The Drawing', color="#e1e4e6")
 define dt = Character('The Drawing', color="#e1e4e6", what_italic=True)
 define n = Character(None) # Internal narrator, no name displayed
 define q = Character('???', color="#000000")
+define qt = Character('???', color="#000000", what_italic=True)
 define t = Character('Teacher', color="#000000")
 define a = Character('School Admin', color="#000000")
 define h = Character('School Director', color ="#000000")
@@ -679,40 +680,107 @@ label start:
     n "Each new step, it's being..."
     n "Colored."                  
 
-
-
     # - PHASE 3 PATH B -
     label phase_3_path_b_start:
     scene black
-    with fade      
+    with fade
+    n "The flame the boy carries has been put out."
+    n "He shall be punished, because stealing is a crime."
+    n "Drawing continues to stand there, in the middle of the courtyard."
+    n "Given the spotlight, it seems as though it is about to say something."
+    n "But, as it is about to speak, it closes its mouth, and chooses not to."
+    n "Why?"
+    n "Why, he has chosen to allow the expulsion to follow through."
+    n "There isn't much to it, this is just karma."
+    n "The boy shouldn't have stolen, and that's that."
+    n "In the distance, the boy walks out of the school gates, giving no glance over to Drawing whatsoever."
+    n "Their paths have split, it seems, fate."
+    n "Stunned, the audience speaks amongst themselves, confused as to what just happened."
+    n "More importantly, they are skeptical of this suddenly walking, talking piece of paper."
+    h "W-what are you? Who are you?"
+    n "Drawing, still staring at the school gate, turns around."
+    d "I am my own person. Please excuse me."
+    n "And with that, Drawing coolly walks towards the school gate, making his departure."
+    n "Still stunned, the director seems to want to say something, but lets Drawing go."
+    n "..."
+    n "..."
+    n "..."
+    n "Drawing, standing in front of the school gate now, turns back once more."
+    n "The audience is still staring back at it, in silence."
+    n "Whether it was out of curiosity, out of fear, Drawing did not know."
+    n "However, Drawing keeps walking."
+    n "For it is its own person, no matter what others think."
+    n "Now that it is own its own, it must learn the grasps of human life."
+    n "Perhaps Drawing will attend school? Or get a job?"
+    n "No. Drawing does not need to go to school. It knows enough."
+    n "However, to get a decent paying job, it may need some credentials, such as a college degree."
+    dt "I'll think about it later. What matters most is what I do right now."
+    n "There's a few ideas as to what Drawing might want to do now."
+    n "It could pursue justice, gather more evidence to send the boy's case to court."
+    n "Well, it's already cut ties with the boy."
+    n "There's no point in adding fuel to the fire."
+    n "The proper punishment, expulsion, as already been set in place."
+    n "To Drawing, independence means moving on and living on your own terms."
+    n "Not getting revenge or pursuing blind justice for something that never even affected it directly in the first place."
+    n "So what if the boy got in trouble for stealing artwork, that is none of Drawing's business."
+    n "It isn't its obligation to go back and make amends, nor go back and make things worse."
+    n "Life goes on, there is no point in walking the same path twice, it must forge its own path here and now."
+    n "The boy may have given it life, but there is no obligation for any repayment, when it isn't even in debt."
+    n "Especially after how the boy has treated it."
+    n "But, as these thoughts flowed through Drawing's stream of conciousness,"
+    n "It decides to just move on."
+    n "Letting the waves carry it to its destination, as it sails across the sea on its own."
+    n "It's own path."
+    n "..."
+    n "..."
+    n "..."
+    qt "I am content."
+    qt "I hold a job as a writer for the daily newspaper, documenting the happenings in the city."
+    qt "How i got this job, it's complicated."
+    qt "Being non-human in a human society is tough, but after a long time, I was able to find stable footing."
+    qt "One day, I was offered to cover the story of a student who was expelled for stealing and plagiarizing artwork from his school,"
+    qt "Now a college student working to repay his debt, the debt he incurred by selling those artworks."
+    qt "Seems as though the clients want their money back."
+    qt "This is none of my business."
+    qt "And so, I politely declined."
+    qt "He got what was coming for him."
+    qt "I can't help but feel a bit bad for him, but a crime is a crime."
+    qt "He should be able to find some steady ground after college anyways."
+    qt "If I can do it, he can too."
+    qt "Do I plan to meet up with him again?"
+    qt "No."
+    qt "I've already moved on."
+    qt "I am merely an observer, for people of all walks of life who I cover in my writings."
+    qt "Although I didn't write about him, I'm still sharing my thoughts about him here."
+    qt "Haha, how ironic."
+    qt "I said I moved on but I still think about him sometimes."
+    qt "Either way, I'm happy with where I am now."
+    qt "I'm my own person now, and despite outward appearances, I'm as human as ever."
+    qt "I don't need to have my hand held for everything."
+    qt "I've basically figured everything out own my own."
+    qt "I have a job, I rent an apartment, I cook my own food."
+    qt "Well, I have to be extra careful when cooking, I'm just paper after all."
+    qt "I got to experience many things for myself, like my first time on a plane, or my first time eating spicy food."
+    qt "The little things, they stick with you for a while, you know?"
+    qt "I guess that's just a part of being human."
+    qt "I learned that life isn't just confined to the things I once knew."
+    qt "Outside the small neighborhood the boy lived in, there's so much to explore and learn."
+    qt "I never realized how colorful the world is, but I guess now that I'm on my own, I have to evaluate my own surroundings."
+    qt "It makes sense that I only just now picked up on it."
+    qt "Being on my own is tough."
+    qt "But hey, is hardship not what builds character?"
+    qt "I'm looking forward to whatever life throws at me next."
+    qt "Today, I received my first paycheck."
+    qt "I went out to the store, and bought something kind of useless."
+    qt "This is what capital is for, no?"
+    qt "The splendid things in life, the ones that bring you joy, even if they are quite redundant."
+    qt "I bought a colorful pillow."
+    qt "Full circle, huh?"
+    qt "Nah. It's square."
+    qt "With each new thing I do on my own, there's a little more color in my life."
+    qt "Whether its buying my own things, or cooking my own food,"
+    qt "My life is a bit more..."
+    qt "Colored."
+    qt "Talk to you soon, \n[player_name].""
 
-
-
-
-
-
-
-
-
-
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
     return
