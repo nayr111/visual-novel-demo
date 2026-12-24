@@ -1,9 +1,10 @@
 planning for the visual novel project.
-as of 12/23/26:
+as of 12/24/26:
 -finished rough draft of the entire script.
--finalized the script (overall polishing) 
--tomorrow: finalize script, type phase 3 into script.rpy, play through the whole game
+-finalized the script (overall polishing).
+-typed phase 3 into script.rpy.
+-tomorrow: finalize script, play through the whole game
 -soon: revise the main gameplay gimmick: points go towards an interactive minigame where the player colors in drawing after every part. 
 
 later:
--initiate phase 2 and focus on game design
+-initiate phase 2 and focus on game design.
