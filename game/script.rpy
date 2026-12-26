@@ -39,7 +39,7 @@ default phase2_path = "" # Tracks "leave" or "stay"
 default defended_creator = False # Tracks permanent divergence (True = Defend, False = Turn In)
 default player_name = "Drawing"
 
-# --- MAIN STORY START ---
+# --- MAIN STORY START --- (about 30-34 mins, depending on reading speed.)
 label start:
     # - PHASE 1 PART 1 -
     label phase_1_part_1:
