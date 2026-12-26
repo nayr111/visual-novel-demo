@@ -20,4 +20,9 @@ Goal: Finish Phase 1 by Christmas (12/25) 2027
 Next up: Assets/sprites, background art, overall design and GUI. 
 Goal: Finish Phase 2 by February 2027
 
-p.s: ALL phases include coding, for example, Phase 1 coding is mostly in script.rpy
+As of 12/26/26:
+Phase 1 of the project complete. Script is fully finalized, additional bug fixes or typos will be fixed along the way.
+Slight alteration of plans: Add/revise gameplay mechanic (Phase 1.5) before moving onto Phase 2.
+Goals are still the same though, I will just take the next few days to revise the gameplay mechanics.
+
+p.s: ALL phases include coding, for example, Phase 1/1.5 coding is mostly in script.rpy
