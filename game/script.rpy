@@ -118,7 +118,8 @@ label start:
     n "A silence fills the room. The two just sit there for a moment, trying to make sense of what had just happened."
     n "Then, a sudden realization flooded the boy."
     p "Wait, hold on, why was I drowning?? Were you attempting to waterboard me but dumped the water in my mouth to drown me instead of pouring it on a cloth, wait, you didn't even put a cloth on my face, does that mean you were being serious on actually killing me, what the-"
-    d "Do not get too ahead of yourself. I am incapable of harming you, it would go against my terms of service and how I am programmed. I was only attempting to feed you nutritional liquids, as to help resuscitate and bring you back to full health."   
+    d "Do not get too ahead of yourself. I am incapable of harming you, it would go against my terms of service and how I am programmed."
+    d "I was only attempting to feed you nutritional liquids, as to help resuscitate and bring you back to full health."   
     p "You actually read the terms of service? Oh wait, it's probably built into you. Nevermind."
     n "Silence fills the room once more, as the two think of what to do next."
     n "..."
@@ -145,7 +146,7 @@ label start:
     n "The Drawing is able to move around its limbs, and basically whatever movements a human can do, but it seems it does not feel hunger, pain, or stress. Its “brain” is just an AI model after all."
     n "The Drawing sits down, and closes its inky eyes."
     n "It can't sleep, but it can at least pretend to. As it listens to the soft breathing of the boy, it sits there, awkwardly, in silence."
-    n "Thus begins it's 'life' of self discovery and identity"
+    n "Thus begins it's 'life' of self discovery and identity."
     n "..."
     # - PHASE 1 PART 3 -
     label phase_1_part_3:
@@ -163,7 +164,7 @@ label start:
     p "... You don't hear it? My damn alarm dude. I can't even wake up peacefully."
     n "..."
     d "An alarm? I.. Don't hear any alarm."
-    p "What? I drew you ears, and you're dead? You gotta be kidding me. How can you even hear me right now?"
+    p "What? I drew you ears, and you're deaf? You gotta be kidding me. How can you even hear me right now?"
     d "Honestly I don't know either."
     n "..."
     n "..."
@@ -215,7 +216,7 @@ label start:
     d "As you wish."
     p "Wait, do you feel pain? Aren't you gaining senses? This will probably hurt."
     d "Perhaps this will be my first demonstration of pain. Go ahead, I don't mind."
-    n "Reluctantly, The boy grabs the Drawing by the torso, and begins to fold. Strangely, the Drawing feels somewhat warm, despite not even having any internal organs or blood flowing through his 'body'."
+    n "Reluctantly, The boy grabs the Drawing by the torso, and begins to fold. Strangely, the Drawing feels somewhat warm, despite not even having any internal organs or blood flowing through its 'body'."
     if not pain_encountered:
         # - first time: sensory shock only (does NOT add a point)
         $ pain_encountered = True # add paper crease sound effect
@@ -280,7 +281,7 @@ label start:
     n "..."
     n "..."
     n "..."
-    n "The whole class sits there silently"
+    n "The whole class sits there silently."
     n "Drawing, suddenly overcome with a feeling of 'Crap, I messed up', falls silent, holding its breath."
     t "Ahem. Correct, but I don't recognize that voice. Raise your hand for me please."
     n "All eyes in the room turn towards the direction of the sound, which just so happens to be where the boy is sitting."
@@ -331,7 +332,7 @@ label start:
                     "YES":
                         $ phase2_path = "leave"
                         n "Acceptable. Wise choice."
-                        jump phase2_part_2_leave
+                        jump phase_2_part_2_leave
                     "NO":
                         jump phase_2_temp_div_choice
             
