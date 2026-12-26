@@ -414,7 +414,8 @@ label start:
     n "Then, a familiar voice rings in Drawing's ear."
     p "Drawing?! What are you.. Nevermind. Um, pretend to just be paper!"
     n "Drawing, hearing the voice of the boy, its creator, feels a rush of mixed feelings."
-    d "Drawing doesn't want to listen to the boy, as he felt hurt from what happened earlier, but at the same time, the logical choice is to listen, as Drawing doesn't know what's going on, and can't move its head around to observe, as it seems as though there are several eyes on it."
+    n "Drawing doesn't want to listen to the boy, as he felt hurt from what happened earlier."
+    n "But, at the same time, the logical choice is to listen, as Drawing doesn't know what's going on, and can't move its head around to observe, as it seems as though there are several eyes on it."
     n "Best to just stay still for the moment."
     n "The real question is, what's going on here?"
     jump phase_2_part_3
@@ -570,7 +571,7 @@ label start:
     n "Drawing, standing in the middle of the courtyard, with dozens of eyes on it, begins to speak, feeling at ease now that it has made its decision."
     d "Everyone, I'll spare you the details of who I am or what I am, but please, listen to what I have to say."
     n "The silence of the courtyard is deafening, the light breeze of the afternoon whistles in the air, as Drawing begins to speak again."
-    d "This boy right here, whatever you may think of him; a student, a nobody, or a theif, he's the one who created me."
+    d "This boy right here, whatever you may think of him; a student, a nobody, or a thief, he's the one who created me."
     d "MY creator."
     d "..."
     d "I acknowledge what he has done wrong, and frankly, I can't condone what he has done, but that doesn't mean I can't forgive him."
@@ -680,6 +681,8 @@ label start:
     n "Drawing begins to run towards the hill."
     n "Each new step, it's being..."
     n "Colored."                  
+
+    return
 
     # - PHASE 3 PATH B -
     label phase_3_path_b_start:
