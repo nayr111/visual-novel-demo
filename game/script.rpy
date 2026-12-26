@@ -781,6 +781,6 @@ label start:
     qt "Whether its buying my own things, or cooking my own food,"
     qt "My life is a bit more..."
     qt "Colored."
-    qt "Talk to you soon, \n[player_name].""
+    qt "Talk to you soon, \n[player_name]."
 
     return
